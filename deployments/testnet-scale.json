@@ -1,0 +1,16 @@
+{
+  "network": "testnet",
+  "measuredAt": "2026-12-24T11:10:31.327Z",
+  "fleet": "CBR5DHV65AMATOECFK2NVX57UGILEKDNP4RJKZMT47E4YBFCIRE7DQ3T",
+  "shops": 180,
+  "shopsOnRelease2": 180,
+  "shopOverTheCap": "This release contract is full: 180 shops.",
+  "publish": {
+    "hash": "b60049747de2abeeb563bc6a787b2e271d5b32dac6bd6076b696dc909686cdb6",
+    "shopTagsWritten": 180,
+    "entriesWritten": 183,
+    "entriesReadOnly": 4,
+    "instructions": 29792331,
+    "writeBytes": 61832
+  }
+}

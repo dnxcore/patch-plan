@@ -1,0 +1,112 @@
+{
+  "network": "testnet",
+  "deployedAt": "2026-12-24T11:11:35.530Z",
+  "token": {
+    "code": "TUSD",
+    "issuer": "GD7F4NPSSA3V4R3TPREG47KHP3Q5N2ZA22QQZADPLVWXXQ7QSK5XUVAF",
+    "contract": "CCN5CGYOANIOUO5WKTBGKFABFRIWBUN2JZEF5GMMVIOWVX2IWWL5MGSJ"
+  },
+  "faucet": "CDR7IUMXR4453L46QZMZZJYP6D7LMQI3DJHT5WO2F25ZPDGRKRXBMPXI",
+  "wasm": {
+    "release": "fd4db58d30539d82206e801e0dd38f905664fff095905aba93eafcdf544bb2d2",
+    "faucet": "d9576e9928e6120b42b9ddd4b1f596e4c1968e0116a0230db84ea6dadf2806f2",
+    "till_v1": "57617db880918b46319e24b69fa5139405658fcd9cbd703c61bfba70a4c8c7d9",
+    "till_v2": "8ef7902731a7e88002d1cbc90a72e30ac5b5175b8ed35dcb6141311867866c77",
+    "till_v3": "c4af0f5f44f2d7dd703eb583145f76f4c8cc1ad184fad189912f7aa8243a02cf",
+    "till_greedy": "d13d85502ade4de4878420fd9bd1870ee3bfe63fbfa05b842493286272aaa5ca"
+  },
+  "record": {
+    "fleet": "CAWYHNFB2W45R7W3IJG3C2FMIOUYVHIJM2VZXVR6GVPKS3KTVBN6QJRY",
+    "price": "50000000",
+    "period": 60,
+    "transactions": [
+      {
+        "step": "Create the release contract with release 1",
+        "hash": "a5938dfaed52edc984cb490758238944bb1edd99761dc6e7b1eefcf3f16356f4",
+        "tags": []
+      },
+      {
+        "step": "corner-cafe pays 24 periods and gets a till",
+        "hash": "558a663fa0a2884e8f5cb922c8444f0917e56937b8bbf22070c83651399cd373",
+        "tags": [
+          "corner-cafe"
+        ]
+      },
+      {
+        "step": "book-barn pays 1 period",
+        "hash": "88c338fd1f8665ab3538f53e2e2182c22891606a196b0b45f8ef234f698296be",
+        "tags": [
+          "book-barn"
+        ]
+      },
+      {
+        "step": "market-stall pays 24 periods",
+        "hash": "45cee3fe794988f2217d0013b18586b2887c5aa0b45065c636404a707dfc105e",
+        "tags": [
+          "market-stall"
+        ]
+      },
+      {
+        "step": "corner-cafe rings up 12.00",
+        "hash": "ed0bd05bcd223e88486521fa77406c1c308b5e19be07edf08731d30d1e5d4503",
+        "tags": []
+      },
+      {
+        "step": "book-barn rings up 7.50",
+        "hash": "60e4c8bc14ddb0759e789c5d3d0138c691fcac5912b7ad3f2620e8a5cfa4705c",
+        "tags": []
+      },
+      {
+        "step": "Publish release 2: moves corner-cafe and market-stall, not the lapsed book-barn",
+        "hash": "0fda34775ad9e35c69fc56fc502f3d0610e55a46b0273a85e28f14c1dc874a53",
+        "tags": [
+          "corner-cafe",
+          "market-stall"
+        ]
+      },
+      {
+        "step": "market-stall leaves and keeps release 2 for good",
+        "hash": "acfa356c70d9d88c9c08956449573e52fd90322b8580396e780f03f3010d8eb1",
+        "tags": []
+      },
+      {
+        "step": "book-barn renews: the payment and the move to release 2 are one transaction",
+        "hash": "fcd73368f232ee6df94141dc58b2d58dcff3921ed44c7f0cb238f3ca0a6f092b",
+        "tags": [
+          "book-barn"
+        ]
+      },
+      {
+        "step": "Publish release 3 as a security fix: reaches the lapsed book-barn too",
+        "hash": "b2b0345a01fb9ab0e44cf79e712d141364d2ee0cc40360a07a0c1f6715420c3e",
+        "tags": [
+          "book-barn",
+          "corner-cafe"
+        ]
+      }
+    ],
+    "finalShops": [
+      {
+        "name": "corner-cafe",
+        "till": "CCWNJ3RPK2WHTEOOASGTYDDQKSYFCOOQWVFIJHVLHYEEIV6UUSGG3DRP",
+        "version": 3,
+        "codeHash": "c4af0f5f44f2d7dd703eb583145f76f4c8cc1ad184fad189912f7aa8243a02cf",
+        "followsTag": true
+      },
+      {
+        "name": "book-barn",
+        "till": "CCFF7KSM35QPK5A4QKGZXHA5AQ5YWU7VZ2OT37GXSS4KQOMQSPJTFQGO",
+        "version": 3,
+        "codeHash": "c4af0f5f44f2d7dd703eb583145f76f4c8cc1ad184fad189912f7aa8243a02cf",
+        "followsTag": true
+      },
+      {
+        "name": "market-stall",
+        "till": "CCVOZCHSAOUEPPVWPR5UB2DOQQJCB53TWS6NRQ5IHIYN7M2CCBIDXSOW",
+        "version": 2,
+        "codeHash": "8ef7902731a7e88002d1cbc90a72e30ac5b5175b8ed35dcb6141311867866c77",
+        "followsTag": false
+      }
+    ]
+  }
+}

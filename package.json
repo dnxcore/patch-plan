@@ -1,0 +1,47 @@
+{
+  "name": "patch-plan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A contract author sells updates by subscription: paid shops get each release at once, lapsed shops stay on the version they have.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite web",
+    "demo": "npm ci && vite web --open",
+    "build": "tsc && vite build web",
+    "preview": "vite preview web",
+    "check": "tsc && prettier --check .",
+    "test": "vitest run",
+    "contracts:build": "stellar contract build",
+    "contracts:test": "stellar contract build && cargo test --workspace",
+    "deploy": "node scripts/deploy.ts",
+    "verify": "node scripts/verify.ts",
+    "measure": "node scripts/measure.ts",
+    "local": "node scripts/local.ts",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@stellar/freighter-api": "6.0.2",
+    "@stellar/stellar-sdk": "17.4.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "axios": "1.23.0",
+    "semver": "^7.8.6"
+  }
+}

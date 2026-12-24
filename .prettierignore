@@ -1,0 +1,9 @@
+target
+dist
+node_modules
+package-lock.json
+deployments
+test-results
+playwright-report
+demo
+*.md
